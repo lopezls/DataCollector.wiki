@@ -15,3 +15,6 @@ Develop a data analytics dashboard that allows the user to easily track specialt
     * A user will be able to have their data collected and displayed as raw data for viewing.
     * **[FR-2:](TBR)** The system shall save all submitted form entries to a CSV file.
     * **[FR-3:](TBR)** The system shall display the collected data as a raw data table within the dashboard and make it available for download.
+## 📍 | Constraints
+* **CON-1:** The dashboard is designed for a single user and does not support multiple users or user authentication.
+* **CON-2:** Data is stored locally in a CSV file and is not connected to a database or cloud storage.
