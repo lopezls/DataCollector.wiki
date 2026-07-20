@@ -15,10 +15,12 @@ Link to be added upon Streamlit Community Cloud deployment
 | Hosting | Streamlit Community Cloud|
 
 ## 💿 | Local Development Setup
-Prerequisites
+**Prerequisites**
 
-Python 3.11+
-Git
+* Python 3.11+
+* Git
+
+**Installation**
 
 ```
 bash
@@ -38,4 +40,25 @@ source .venv/bin/activate
 
 # Install dependencies
 pip install streamlit pandas plotly
+```
+**Run the App**
+```
+streamlit run Home.py
+```
+
+## 🚧 | Project Structure
+
+```
+DataCollector/
+│
+├── Home.py                   # Main entry point and navigation
+├── pharmacy_data.db          # SQLite database (auto-created on first run)
+├── requirements.txt          # Python dependencies
+│
+└── pages/
+    ├── CollectionForm.py     # Clinical data entry form
+    ├── Analytics.py          # KPI dashboard and charts
+    ├── RawData.py            # Data table and CSV export
+    ├── drug_catalog.py       # Drug to therapeutic category mapping
+    └── info.py               # Project information page
 ```
