@@ -8,3 +8,5 @@ Despite the clinical significance of this work, no structured system exists to c
 
 ## 💿 | Business Requirement
 Develop a clinical documentation and analytics platform that enables a specialty pharmacist to capture structured encounter data and surface real-time metrics on their clinical activity including counseling rates, survey completion, adverse drug event trends, and therapeutic category distribution. The platform serves as both an operational tool and an evidence base for demonstrating clinical impact.
+
+*[Click here for Use-Cases](https://github.com/lopezls/DataCollector/issues/1)** 
