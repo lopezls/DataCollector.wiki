@@ -1,9 +1,10 @@
-# 💿 | Data Collector for work 
-## Problem
-As a Clinical Specialty Pharmacist, I work with high cost medications that require a lot adherence and counseling. These medications if not taken appropriately or if discontinued due to side effects can leads tens of thousands of dollars lots. Not only is that a loss for the PBMs and manufacturers but it is also a loss for patients. Additionally, I would like to be apply for board certification. Although, when applying proof if not required, at any moment one can be audited and proof would need to be readily available. This data collector will be used to quantify my impact and collect data for board certification.
+# 💊 Specialty Pharmacy Clinical Documentation & Analytics Platform
+## 💿 | Overview
+A clinical metrics tracking application for specialty pharmacy patient management program interactions. Designed and developed by a practicing Senior Specialty Consultative Pharmacist with firsthand domain expertise in high-acuity specialty biologic therapy management.
 
-## 📍 |Business Requirement
-Develop a data analytics dashboard that allows the user to easily track specialty medication metrics such as counseling provided, surveys administered, and ADEs reported. This will help the user monitor their clinical impact and provide readily available data to serve as supporting evidence for board certification.
+## 📍 | Problem
+Specialty pharmacists managing high-cost biologic therapies such as oncology, immunology, and neurology agents routinely conduct critical clinical interventions daily: medication counseling, adherence monitoring, psychosocial screenings, and adverse drug event reporting. These interactions directly impact patient outcomes, medication adherence, and therapy continuity for medications that can cost tens of thousands of dollars annually.
+Despite the clinical significance of this work, no structured system exists to capture, quantify, or analyze these interactions at the individual pharmacist level. An individual performing these interventions has no evidence to prove such an impact.
 
-
-## 💿 | Extra
+## 💿 | Business Requirement
+Develop a clinical documentation and analytics platform that enables a specialty pharmacist to capture structured encounter data and surface real-time metrics on their clinical activity including counseling rates, survey completion, adverse drug event trends, and therapeutic category distribution. The platform serves as both an operational tool and an evidence base for demonstrating clinical impact.
