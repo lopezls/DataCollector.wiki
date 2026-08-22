@@ -40,4 +40,21 @@ Counseling and depression screenings, completed using PHQ-2 and PHQ-9, were the 
 **Counseling-** Due to the large volume of autoimmune drug encounters, clinical training should focus on these disease states and their accompanying drugs since the majority of patients served would fall into this category.  
 **Language Resources-** The large population served in Spanish supports the clinical value of providing written resources in Spanish for ease of understanding and transmission of patient education. Expansion of multilingual resources beyond English and Spanish can be considered once more data has been collected and prevalent groups are discovered. 
 **ADE Monitoring-**Diarrhea being the most reported ADE across the top two drugs and as a potential  barrier to continuing treatment demonstrates that proactive counseling focus on diarrhea management strategies at the start of treatment may lead to better quality of life for the patient as well as continued treatment. 
+**Survey Completion-** Depression screening using PHQ-2 and PHQ-9 tools was administered across the majority of encounters reflecting the clinical responsibility to assess psychosocial risk factors in patients managing complex chronic conditions. Adherence and food insecurity surveys showed variable completion rates consistent with the dynamic nature of patient management program calls as well as individual program requirements. Future data may look to see if a connection could be seen between food insecurity being assess, expression of experience food insecurity, and if connected to local resources. 
+
+
+***
+## **Limitations**
+This analysis is based on a small single-pharmacist dataset over a short period of time. It should be noted that these findings should be treated as a starting part for further data collection, exploration,  and hypothesis generating rather than statistically definitive. A larger data covering the entire department of 40+ pharmacists over a longer period of time would help draw more concrete conclusions that could help support actual impactful department and workflow changes. 
+
+***
+## **Tools Used**
+Python, SQL, SQLite, Plotly, Streamlit
+
+**Platform:** Specialty Pharmacy Clinical Documentation & Analytics Platform
+github.com/lopezls/DataCollector
+
+***
+# **Disclaimer**
+This analysis was conducted using de-identified encounter data collected through an independently developed clinical documentation platform. No real patient identifying information was used or stored at any point in this project.
 
